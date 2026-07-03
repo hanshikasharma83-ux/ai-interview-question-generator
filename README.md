@@ -1,10 +1,10 @@
-# 🎯 AI Interview Question Generator
+#  AI Interview Question Generator
 
 A Gemini-powered web app that reads your resume, extracts your skills, and generates fresh personalized interview questions — every single time.
 
 ---
 
-## 🚀 How to Run (VS Code)
+##  How to Run (VS Code)
 
 ### Step 1: Download & Open Project
 1. Extract the zip file
@@ -31,11 +31,10 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The app will open automatically at **http://localhost:8501** 🎉
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 ```
 Interview_Question_Generator/
 ├── app.py                  # Main Streamlit UI
@@ -48,12 +47,12 @@ Interview_Question_Generator/
 
 ---
 
-## 🔑 API Key
+##  API Key
 Get your free Gemini API key at: https://aistudio.google.com/
 
 ---
 
-## ✨ Features
+##  Features
 - Upload PDF or DOCX resume
 - Auto-detects 100+ technical skills
 - Generates fresh questions via **Gemini 1.5 Flash** (never from a fixed database)
